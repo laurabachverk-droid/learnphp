@@ -1,10 +1,10 @@
 <?php
 
-use App\\Controllers\\ArticlesController;
-use App\\Controllers\\AuthController;
-use App\\Controllers\\PublicController;
-use App\\Controllers\\UsersController;
-use App\\Router;
+use App\Controllers\ArticlesController;
+use App\Controllers\AuthController;
+use App\Controllers\PublicController;
+use App\Controllers\UsersController;
+use App\Router;
 
 Router::get('/', [PublicController::class, 'index']);
 
